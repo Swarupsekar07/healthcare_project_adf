@@ -1,0 +1,12 @@
+{
+	"name": "POSTGRESS_DS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "POSTGRESSQL_HEALTHCARE_LS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	}
+}
